@@ -1,0 +1,8 @@
+# never commit game files or patched copies of them
+*.exe
+*.dll
+*.dat
+*.before-default-stance
+
+__pycache__/
+.venv/
